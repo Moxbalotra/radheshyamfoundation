@@ -83,11 +83,5 @@ const back=document.getElementById('backtop');
 window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>500));
 back.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('enquiry').addEventListener('submit',e=>{
- e.preventDefault();
- const name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim(),scheme=document.getElementById('scheme').value,msg=document.getElementById('message').value.trim();
- const text=`नमस्कार राधेश्याम फाउंडेशन,%0Aमेरा नाम: ${encodeURIComponent(name)}%0Aमोबाइल: ${encodeURIComponent(phone)}%0Aयोजना: ${encodeURIComponent(scheme)}%0Aसंदेश: ${encodeURIComponent(msg)}%0Aकृपया मुझे जानकारी दें।`;
- window.open('https://wa.me/917415511008?text='+text,'_blank');
-});
-</script>
+
 </body></html>
